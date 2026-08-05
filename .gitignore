@@ -1,0 +1,21 @@
+# Local Environment Configuration (CRITICAL - Keeps your API keys private!)
+.env
+
+# Python Virtual Environment
+myvenv/
+venv/
+ENV/
+.venv/
+
+# Python Cache and Compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor Specific Files
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
