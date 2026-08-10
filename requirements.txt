@@ -1,6 +1,7 @@
 #Langchain Core
 langchain
 langchain-Core
+langchain-community
 
 # OpenAI Integration
 langchain-openai
@@ -30,3 +31,9 @@ scikit-learn
 
 # Chain Graphs
 grandalf
+
+# PyPDF Document loader
+pypdf
+
+# bs4 package for BeautifulSoup
+bs4
