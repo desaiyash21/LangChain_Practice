@@ -42,3 +42,7 @@ bs4
 # Langchain Text Splitters
 langchain-text-splitters
 
+# Chroma
+langchain-Chroma
+chromadb
+tiktoken
