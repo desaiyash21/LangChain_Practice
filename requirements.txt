@@ -2,6 +2,7 @@
 langchain
 langchain-Core
 langchain-community
+langchain-experimental
 
 # OpenAI Integration
 langchain-openai
@@ -37,3 +38,7 @@ pypdf
 
 # bs4 package for BeautifulSoup
 bs4
+
+# Langchain Text Splitters
+langchain-text-splitters
+
