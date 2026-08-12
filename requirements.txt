@@ -46,3 +46,6 @@ langchain-text-splitters
 langchain-Chroma
 chromadb
 tiktoken
+
+# Retrievers
+wikipedia
