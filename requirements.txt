@@ -3,6 +3,7 @@ langchain
 langchain-Core
 langchain-community
 langchain-experimental
+langchain-classic
 
 # OpenAI Integration
 langchain-openai
@@ -49,3 +50,5 @@ tiktoken
 
 # Retrievers
 wikipedia
+
+faiss-cpu
