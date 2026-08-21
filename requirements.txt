@@ -51,4 +51,8 @@ tiktoken
 # Retrievers
 wikipedia
 
+# Vector Store
 faiss-cpu
+
+# DuckDuckGo Search
+ddgs
